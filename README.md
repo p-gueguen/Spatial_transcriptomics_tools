@@ -147,6 +147,12 @@
 - [TISSUE](https://github.com/sunericd/TISSUE) - [Python] - Transcript imputation with spatial single-cell uncertainty estimation
 - [SpaIM](https://github.com/QSong-github/SpaIM) - [Python] - Single-cell Spatial Transcriptomics Imputation via Style Transfer
 - [Cellpin](https://github.com/Saur-Lab/cellpin) - [Python] - Lightweight probabilistic model for reference-based imputation and denoising of spatial transcriptomes from an scRNA-seq reference, enabling transcriptome-wide imputation and atlas-to-spatial label transfer for targeted-panel and full-transcriptome data | [Paper](https://doi.org/10.64898/2026.06.02.729566)
+- [ENVI](https://github.com/dpeerlab/ENVI) - [Python] - Conditional variational autoencoder jointly embedding scRNA-seq and spatial transcriptomics to impute unmeasured genes and infer cellular niche covariance matrices (COVET) | [Paper](https://doi.org/10.1038/s41587-024-02193-4)
+- [gimVI](https://github.com/scverse/scvi-tools) - [Python] - Joint deep generative model in scvi-tools integrating unpaired scRNA-seq and spatial transcriptomics for missing-gene imputation | [Paper](https://arxiv.org/abs/1905.02269)
+- [SPRITE](https://github.com/sunericd/SPRITE) - [Python] - Meta-algorithm improving spatial gene expression imputation via gene-correlation and spatial-neighborhood residual propagation | [Paper](https://doi.org/10.1093/bioinformatics/btae253)
+- [stDiff](https://github.com/fdu-wangfeilab/stDiff) - [Python] - Diffusion-based generative model imputing unmeasured spatial gene expression conditioned on scRNA-seq references | [Paper](https://doi.org/10.1093/bib/bbae171)
+- [stPainter](https://github.com/yyh030806/stPainter) - [Python] - Reference-guided latent diffusion model predicting transcriptome-wide spatial gene expression from targeted panels | [Paper](https://doi.org/10.1038/s41467-026-76552-x)
+- [scConcept](https://github.com/theislab/scConcept) - [Python] - Contrastive pretrained transformer producing panel-invariant single-cell and spatial representations for cross-panel alignment and gene reconstruction
 
 ### Bias Correction
 
@@ -419,6 +425,10 @@
 - [STFlow](https://github.com/Graph-and-Geometric-Learning/STFlow) - [Python] - Scalable generation of spatial transcriptomics from histology images via whole-slide flow matching
 - [AESTETIK](https://github.com/ratschlab/aestetik) - [Python] - Representation learning for multi-modal spatially resolved transcriptomics data (Bioinformatics) | [Paper](https://doi.org/10.1093/bioinformatics/btag316)
 - [Spatial-Continuum-Oncology](https://github.com/Lukecele/spatial-continuum-oncology) - [Python] - Biophysical reaction-diffusion transport theory of pharmacological sanctuaries and in silico resistance prediction in NSCLC (RUO) | [Paper](https://doi.org/10.21203/rs.3.rs-11530312/v1)
+- [BLEEP](https://github.com/bowang-lab/BLEEP) - [Python] - Bi-modal contrastive learning pairing H&E image patches and spatial transcriptomics for retrieval-based gene expression prediction (NeurIPS 2023) | [Paper](https://arxiv.org/abs/2306.01859)
+- [TRIPLEX](https://github.com/NEXGEM/TRIPLEX) - [Python] - Multi-resolution transformer fusing target spot, local context, and global WSI morphology for spatial gene expression prediction from histology (CVPR 2024) | [Paper](https://doi.org/10.1109/CVPR52733.2024.01103)
+- [GHIST](https://github.com/SydneyBioX/GHIST) - [Python] - Deep learning framework predicting spatially resolved single-cell gene expression directly from H&E histology images | [Paper](https://doi.org/10.1038/s41592-025-02795-z)
+- [Morph2Mol](https://github.com/zchxhcz1/Morph2Mol) - [Python] - Morphology-to-molecular framework predicting transcriptome-wide single-cell spatial gene expression from H&E histology via SE(2)-equivariant encoding and retrieval | [Paper](https://arxiv.org/abs/2608.08366)
 
 ## Benchmarks
 
@@ -444,6 +454,8 @@
 - [BEASTsim](https://doi.org/10.1093/bib/bbag144) - [Paper] - Benchmarks four ST simulators across five datasets; SRTsim best reference-based, scDesign3 best reference-free
 - [Imputation benchmark](https://doi.org/10.1093/bib/bbag027) - [Paper] - Seven imputation methods over 23 datasets and five platforms; the winner is platform-dependent (gimVI on Visium, MAGIC on Stereo-seq, Tangram on Slide-seqV2)
 - [Segmentation error impact](https://doi.org/10.1038/s41588-025-02497-4) - [Paper] - Shows segmentation error confounds differential expression, neighbour influence and ligand-receptor inference, frequently dominating the result; Proseg recommended, cellAdmix corrects
+- [STP-Bench](https://github.com/NEXGEM/STP-Bench) - [Python] - Standardized benchmark evaluating histology-to-spatial-transcriptomics prediction methods across biological conservation, spatial structure, and clinical generalization
+- [Mean-expression mirage in H&E-to-ST prediction](https://doi.org/10.64898/2026.09.15.751768) - [Paper] - Shows across 171 sections that pooled MSE and per-cell correlation in H&E-to-ST foundation models are dominated (>90%) by slide-level gene-mean transfer rather than spatial variation
 
 ### Simulators & Ground Truth
 
